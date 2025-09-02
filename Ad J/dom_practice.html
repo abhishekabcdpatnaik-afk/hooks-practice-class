@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .yellobackground{
+            background-color: yellow;
+        }
+    </style>
+</head>
+<body>
+    <h1>This is heading</h1>
+    <h1 class="heading">This is heading 2</h1>
+    <div id="container">Hey there doing fine
+    </div>
+    <div id="content"><p style="display: none;">This is a good place</p></div>
+    <!-- <button id="btn" onclick="clickFunction()">click me</button> -->
+    <button id="btn">click me</button>
+
+</body>
+<script>
+    // let heading=document.getElementsByTagName('h1');
+    // console.log(heading)
+    // let heading=document.getElementsByClassName("heading");
+    // console.log(heading)
+
+    // let container=document.getElementById("container");
+    // console.log(container);
+    // container.innerHTML="<i>this is a text</i>";
+    // container.innerText="this is a text"
+    // console.log(container.innerText);
+
+    let content=document.getElementById("content");
+    // console.log(content.innerHTML)
+    // console.log(content.innerText)
+    // console.log(content.textContent);
+
+    // let contOne=document.querySelectorAll("h1");
+    // console.log(contOne);
+
+    // let cont=document.querySelector("h1");
+    // let cont=document.querySelector(".heading");
+    let cont=document.querySelector("#container");
+    // console.log(cont)
+    // cont.style.color='green';
+    // cont.style.backgroundColor="yellow";
+
+    let para=document.createElement("p");
+    para.innerText="what about you?"
+    cont.appendChild(para);
+
+    let paraTwo=document.createElement("p");
+    paraTwo.innerText="Good to see you"
+    cont.appendChild(paraTwo);
+
+    // cont.removeChild(paraTwo);
+
+    // let firstHeading=document.querySelector(".heading");
+    // firstHeading.classList.add("yellobackground");
+
+    // function clickFunction(){
+    //     let firstHeading=document.querySelector(".heading");
+    //     firstHeading.classList.add("yellobackground");
+    // }
+
+    let btn=document.querySelector("#btn");
+    btn.addEventListener('click',()=>{
+        let firstHeading=document.querySelector(".heading");
+        firstHeading.classList.add("yellobackground");
+    })
+
+
+
+    
+    
+    
+
+</script>
+</html>

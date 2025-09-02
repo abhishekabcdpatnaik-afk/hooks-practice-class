@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .active{
+        background-color:#f0f0f0;
+        color:red;
+    }
+    a{
+        font-size: 30px;
+        font-style: italic;
+    }
+    li{
+        margin: 20px;
+    }
+    </style>
+</head>
+<body>
+    <ul id="menu">
+        <li ><a href="#">Home</a></li>
+        <li ><a href="#">About</a></li>
+        <li ><a href="#">Contact</a></li>
+    </ul>
+    <script>
+        const links=document.querySelectorAll("#menu li a");
+
+        links.forEach((link)=>{
+            link.addEventListener("click", () => {
+            links.forEach((link)=> link.classList.remove("active"));
+            link.classList.add("active");
+            });
+        });
+    </script>
+    
+</body>
+</html>
